@@ -1,0 +1,10 @@
+# Dependencias de Tic-Tac-Toe Minimax (versión Python)
+# La versión Python del juego Tic-Tac-Toe con algoritmo Minimax
+
+# Este proyecto no tiene dependencias externas requeridas
+# Python 3.7+ incluye todas las librerías necesarias
+
+# Dependencias opcionales para desarrollo:
+pytest>=6.0  # Para pruebas unitarias
+black>=21.0  # Para formateo de código
+flake8>=3.9  # Para análisis estático
